@@ -1,0 +1,74 @@
+/* global css */
+
+* {
+    /* bular menga taglarni defaul (zavodan chiqan) holatini olib tashlash uchun kerak */
+    margin: 0;
+    padding: 0;
+    /* box model content box va border box */
+    /* content box width 100px + padding 20px == 140px haqiqiy width 140px*/
+    /* border box width 100px - padding 20px = 60px haqiqiy width 100px*/
+    box-sizing: border-box;
+}
+
+
+/* list  */
+/* un order list  tartibsiz*/
+/* order list  tartibli*/
+ul, ol {
+    list-style: none;
+}
+
+a {
+    /* matn tagidagi chiziqni olib tashlaydi */
+    text-decoration: none;
+}
+
+button {
+    /* mishka borgan payti bosish ishorasini korsatadi */
+    cursor: pointer;
+}
+
+.container {
+    max-width: 1280px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* header */
+
+.site-header {
+    padding: 60px 0;
+}
+
+.header__wrapper {
+    display: flex;
+    align-items: center;
+}
+
+.header__logo {
+    margin-right: auto;
+}
+
+.nav__list {
+    display: flex;
+    gap: 40px;
+    margin-right: 40px;
+}
+
+.nav__link {
+    font-size: 20px;
+    color: #000;
+}
+
+.header__action {
+    width: 231px;
+    height: 68px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+    border-radius:14px ;
+    font-size: 20px;
+    color: #000;
+}
